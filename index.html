@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Altitude · Walk the Dolomites</title>
-  <meta name="description" content="Guided hut-to-hut walking routes through the Dolomites. Landing page concept.">
+  <title>Altitude · Cave Reveal Hero · Landing Page Concept</title>
+  <meta name="description" content="Landing page concept: a cinematic walk out of a cave onto the Dolomites, built from two photographs and code.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -21,108 +21,95 @@
     <nav class="nav">
       <a class="nav__logo" href="#">Altitude</a>
       <ul class="nav__links">
-        <li><a href="#routes">Routes</a></li>
-        <li><a href="#huts">Huts</a></li>
-        <li><a href="#seasons">Seasons</a></li>
-        <li><a href="#journal">Journal</a></li>
+        <li><a href="#concept">Concept</a></li>
+        <li><a href="#layers">Layers</a></li>
+        <li><a href="#motion">Motion</a></li>
+        <li><a href="#skills">Skills</a></li>
       </ul>
-      <a class="nav__cta" href="https://softburn.tech">Plan a trip</a>
+      <a class="nav__cta" href="https://softburn.tech">Softburn.tech</a>
     </nav>
 
     <p class="hero__intro"><span class="mask"><span>Step through the dark.</span></span></p>
 
     <div class="hero__title">
       <h1 aria-label="Dolomites">Dolomites</h1>
-      <p class="hero__side">Three limestone towers, two thousand metres up, lit blue in the last minutes of the day.<br><a href="#routes">Explore the routes</a></p>
+      <p class="hero__side">Three limestone towers, two thousand metres up, lit blue in the last minutes of the day.<br><a href="#concept">How it was made</a></p>
     </div>
 
     <button class="hero__replay" type="button">Replay</button>
   </section>
 
   <main>
-    <section class="statement">
-      <p class="statement__lead reveal">We plan slow, hut-to-hut walks through the Dolomites, so all you have to do is put one foot in front of the other.</p>
-      <div class="statement__cols">
-        <p class="reveal">Every route is walked by our guides each season. We book the huts, move your luggage between valleys and keep a plan B for the weather.</p>
-        <p class="reveal">Small groups of up to eight, or a private guide for two. No summit races, just long days in good light and dinners above the clouds.</p>
-      </div>
-    </section>
-
-    <section class="routes" id="routes">
+    <section class="statement" id="concept">
       <header class="section-head">
         <span class="section-head__num">01</span>
-        <h2>Routes</h2>
+        <h2>Concept</h2>
       </header>
-      <div class="routes__grid">
-        <article class="route reveal">
-          <div class="ph ph--portrait"><span>Image · Route 01 · 4:5</span></div>
-          <h3>Tre Cime Loop</h3>
-          <dl class="route__meta"><div><dt>Days</dt><dd>3</dd></div><div><dt>Distance</dt><dd>28 km</dd></div><div><dt>Level</dt><dd>Moderate</dd></div></dl>
-        </article>
-        <article class="route reveal">
-          <div class="ph ph--portrait"><span>Image · Route 02 · 4:5</span></div>
-          <h3>Alta Via 1</h3>
-          <dl class="route__meta"><div><dt>Days</dt><dd>9</dd></div><div><dt>Distance</dt><dd>120 km</dd></div><div><dt>Level</dt><dd>Demanding</dd></div></dl>
-        </article>
-        <article class="route reveal">
-          <div class="ph ph--portrait"><span>Image · Route 03 · 4:5</span></div>
-          <h3>Seceda Ridge</h3>
-          <dl class="route__meta"><div><dt>Days</dt><dd>2</dd></div><div><dt>Distance</dt><dd>17 km</dd></div><div><dt>Level</dt><dd>Easy</dd></div></dl>
-        </article>
+      <p class="statement__lead reveal">A landing page that opens like a film. You start inside a dark cave and walk out into the light of the Dolomites.</p>
+      <div class="statement__cols">
+        <p class="reveal">Most hero sections show a picture. This one gives the visitor a moment: a beat in the dark, a step forward, then the view. The page earns attention before it asks for any.</p>
+        <p class="reveal">Everything is built from two still photographs and code. No video, no 3D scene, no image sequence, so the intro loads fast and stays sharp on every screen.</p>
       </div>
     </section>
 
-    <section class="huts" id="huts">
+    <section class="layers" id="layers">
       <header class="section-head">
         <span class="section-head__num">02</span>
-        <h2>Huts</h2>
+        <h2>Two layers</h2>
       </header>
-      <div class="huts__layout">
-        <div class="ph ph--wide reveal"><span>Image · Hut interior · 3:2</span></div>
-        <ol class="huts__list">
-          <li class="reveal"><span>Rifugio Locatelli</span><span>2,405 m</span></li>
-          <li class="reveal"><span>Rifugio Lagazuoi</span><span>2,752 m</span></li>
-          <li class="reveal"><span>Rifugio Nuvolau</span><span>2,575 m</span></li>
-          <li class="reveal"><span>Rifugio Firenze</span><span>2,037 m</span></li>
-        </ol>
+      <div class="layers__grid">
+        <figure class="layer reveal">
+          <div class="layer__frame"><img src="assets/img/dolomites.jpg" alt="Back layer: the Tre Cime di Lavaredo at twilight"></div>
+          <figcaption><span>Back layer</span>The landscape. Chosen for blue hour light so the three towers read as one silhouette through a small opening.</figcaption>
+        </figure>
+        <figure class="layer reveal">
+          <div class="layer__frame layer__frame--checker"><canvas class="layer__cave" aria-label="Front layer: the cave with its opening cut out"></canvas></div>
+          <figcaption><span>Front layer</span>A cave photographed in India, graded down to match alpine dusk. The opening is traced by hand on a pixel grid and cut out in the browser.</figcaption>
+        </figure>
       </div>
+      <ol class="layers__steps">
+        <li class="reveal"><span>Trace</span>An outline of 83 points follows the rock edge on the full size photo.</li>
+        <li class="reveal"><span>Erode</span>The cut is pulled 3px into the opening so no grey sky fringe survives.</li>
+        <li class="reveal"><span>Feather</span>A 1.2px soft edge keeps the rim photographic instead of vector sharp.</li>
+        <li class="reveal"><span>Grade</span>Brightness, saturation and hue bring warm sandstone into cold mountain light.</li>
+      </ol>
     </section>
 
-    <section class="seasons" id="seasons">
+    <section class="motion" id="motion">
       <header class="section-head">
         <span class="section-head__num">03</span>
-        <h2>Seasons</h2>
+        <h2>Motion</h2>
       </header>
-      <div class="seasons__grid">
-        <div class="season reveal"><h3>June</h3><p>Snow lingers on the high passes. Quiet trails, wildflowers below 2,000 m.</p></div>
-        <div class="season reveal"><h3>July · August</h3><p>All huts open, long evenings. Book early, storms build most afternoons.</p></div>
-        <div class="season reveal"><h3>September</h3><p>Clear air, cooler days and the best light of the year. Our favourite month.</p></div>
-        <div class="season reveal"><h3>Winter</h3><p>Huts close. Snowshoe days from the valley towns on request.</p></div>
+      <p class="motion__intro reveal">One timeline, six seconds. The cave and the landscape scale in opposite directions, which the eye reads as walking forward, not as zooming a flat picture.</p>
+      <div class="chart reveal" aria-label="Animation timeline">
+        <div class="chart__scale"><span>0s</span><span>1s</span><span>2s</span><span>3s</span><span>4s</span><span>5s</span><span>6s</span><span>7s</span></div>
+        <div class="chart__rows"></div>
+      </div>
+      <div class="motion__notes">
+        <p class="reveal"><span>Easing</span>Exponential in and out on the walk, so the move starts slow, rushes, and lands softly.</p>
+        <p class="reveal"><span>Type</span>The title rises letter by letter from behind a mask, 45ms apart.</p>
+        <p class="reveal"><span>Hold</span>After the intro the landscape keeps drifting, so the still frame never looks frozen.</p>
       </div>
     </section>
 
-    <section class="journal" id="journal">
+    <section class="skills" id="skills">
       <header class="section-head">
         <span class="section-head__num">04</span>
-        <h2>Journal</h2>
+        <h2>Skills on show</h2>
       </header>
-      <div class="journal__grid">
-        <a class="post reveal" href="#">
-          <div class="ph ph--wide"><span>Image · Article · 3:2</span></div>
-          <span class="post__tag">Field notes</span>
-          <h3>What to pack for a week between huts</h3>
-        </a>
-        <a class="post reveal" href="#">
-          <div class="ph ph--wide"><span>Image · Article · 3:2</span></div>
-          <span class="post__tag">Routes</span>
-          <h3>Reading the afternoon sky above Cortina</h3>
-        </a>
-      </div>
+      <ul class="skills__list">
+        <li class="reveal"><h3>Art direction</h3><p>One ownable idea, framed like a film title sequence, with editorial serif type and a restrained palette.</p></li>
+        <li class="reveal"><h3>Photo compositing</h3><p>Two unrelated photographs matched in light and colour until they read as one place.</p></li>
+        <li class="reveal"><h3>Motion design</h3><p>Choreography, timing and easing planned as a sequence, not as separate effects.</p></li>
+        <li class="reveal"><h3>Image processing in code</h3><p>Masking, erosion and feathering done on a canvas at load time, from a hand traced outline.</p></li>
+        <li class="reveal"><h3>Front end engineering</h3><p>Vanilla HTML, CSS and JavaScript with GSAP. No build step, edge safe layers, reduced motion support.</p></li>
+        <li class="reveal"><h3>Responsive QA</h3><p>Every frame of the intro checked on desktop, tablet and phone, with the crop tuned per screen.</p></li>
+      </ul>
     </section>
 
     <section class="cta">
-      <p class="cta__kicker reveal">Next season starts in June</p>
-      <a class="cta__link reveal" href="https://softburn.tech">Plan a trip</a>
+      <p class="cta__kicker reveal">Have a page that needs a moment like this?</p>
+      <a class="cta__link reveal" href="https://softburn.tech">Let's talk</a>
     </section>
   </main>
 

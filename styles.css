@@ -237,27 +237,6 @@ h3 {
   line-height: 1.1;
 }
 
-/* Image placeholders */
-.ph {
-  position: relative;
-  background: linear-gradient(160deg, #161a20, #0d1014);
-  border: 1px solid var(--line);
-  overflow: hidden;
-}
-
-.ph--portrait { aspect-ratio: 4 / 5; }
-.ph--wide { aspect-ratio: 3 / 2; }
-
-.ph span {
-  position: absolute;
-  left: 16px;
-  bottom: 14px;
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
 /* Statement */
 .statement__lead {
   max-width: 22ch;
@@ -278,93 +257,169 @@ h3 {
   color: var(--muted);
 }
 
-/* Routes */
-.routes__grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: clamp(16px, 2.5vw, 32px);
-}
-
-.route h3 { margin-top: 20px; }
-
-.route__meta {
-  display: flex;
-  gap: 28px;
-  margin-top: 14px;
-  font-size: 13px;
-}
-
-.route__meta dt {
-  color: var(--muted);
+/* Small uppercase labels inside captions, steps and notes */
+.layer figcaption span,
+.layers__steps span,
+.motion__notes span {
+  display: block;
+  margin-bottom: 8px;
   font-size: 11px;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  margin-bottom: 4px;
+  color: var(--paper);
 }
 
-/* Huts */
-.huts__layout {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  gap: clamp(24px, 5vw, 80px);
-  align-items: start;
-}
-
-.huts__list { list-style: none; }
-
-.huts__list li {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  padding: 22px 0;
-  border-bottom: 1px solid var(--line);
-  font-family: var(--serif);
-  font-size: clamp(24px, 2.4vw, 34px);
-}
-
-.huts__list li span:last-child {
-  font-family: var(--sans);
-  font-size: 13px;
-  color: var(--muted);
-}
-
-/* Seasons */
-.seasons__grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: clamp(20px, 3vw, 40px);
-}
-
-.season {
-  padding-top: 20px;
-  border-top: 1px solid var(--line);
-}
-
-.season p {
-  margin-top: 14px;
-  font-size: 14px;
-  line-height: 1.7;
-  color: var(--muted);
-}
-
-/* Journal */
-.journal__grid {
+/* Layers */
+.layers__grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: clamp(16px, 2.5vw, 32px);
 }
 
-.post { text-decoration: none; }
+.layer__frame {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #0d1014;
+}
 
-.post .ph { transition: border-color 0.4s; }
-.post:hover .ph { border-color: rgba(238, 241, 244, 0.4); }
-
-.post__tag {
+.layer__frame img,
+.layer__frame canvas {
   display: block;
-  margin: 20px 0 10px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Checkerboard shows where the cave is transparent */
+.layer__frame--checker {
+  background-color: #1a1e24;
+  background-image:
+    linear-gradient(45deg, #232830 25%, transparent 25%, transparent 75%, #232830 75%),
+    linear-gradient(45deg, #232830 25%, transparent 25%, transparent 75%, #232830 75%);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+.layer__cave {
+  filter: brightness(0.62) saturate(0.55) contrast(1.15) sepia(0.1) hue-rotate(-8deg);
+}
+
+.layer figcaption {
+  margin-top: 18px;
+  max-width: 46ch;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.layers__steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(20px, 3vw, 40px);
+  margin-top: clamp(48px, 6vw, 80px);
+}
+
+.layers__steps li {
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* Motion */
+.motion__intro {
+  max-width: 34ch;
+  font-family: var(--serif);
+  font-size: clamp(26px, 2.8vw, 40px);
+  line-height: 1.2;
+  margin-bottom: 48px;
+}
+
+.chart {
+  --scale: 7;
+  padding: 28px clamp(16px, 2.5vw, 32px);
+  border: 1px solid var(--line);
+  background: #0b0e12;
+}
+
+.chart__scale,
+.chart__row {
+  display: grid;
+  grid-template-columns: clamp(110px, 16vw, 200px) 1fr;
+  align-items: center;
+}
+
+.chart__scale {
+  grid-template-columns: clamp(110px, 16vw, 200px) repeat(7, 1fr) 0;
+  margin-bottom: 14px;
   font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.chart__scale span:first-child { grid-column: 2; }
+
+.chart__row {
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.chart__track {
+  position: relative;
+  height: 14px;
+}
+
+.chart__bar {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  left: calc(var(--start) / var(--scale) * 100%);
+  width: calc(var(--dur) / var(--scale) * 100%);
+  background: var(--paper);
+  border-radius: 2px;
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: calc(var(--start) * 0.12s);
+}
+
+.chart__bar--soft { background: rgba(238, 241, 244, 0.35); }
+
+.chart.is-in .chart__bar { transform: scaleX(1); }
+
+.motion__notes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(20px, 3vw, 40px);
+  margin-top: 48px;
+}
+
+.motion__notes p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* Skills */
+.skills__list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: clamp(20px, 3vw, 40px);
+}
+
+.skills__list li {
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--line);
+}
+
+.skills__list p {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.7;
   color: var(--muted);
 }
 
@@ -433,9 +488,9 @@ h3 {
 /* ---------- Small screens ---------- */
 
 @media (max-width: 900px) {
-  .routes__grid, .journal__grid { grid-template-columns: 1fr; }
-  .huts__layout { grid-template-columns: 1fr; }
-  .seasons__grid { grid-template-columns: repeat(2, 1fr); }
+  .layers__grid { grid-template-columns: 1fr; }
+  .layers__steps, .skills__list { grid-template-columns: repeat(2, 1fr); }
+  .motion__notes { grid-template-columns: 1fr; gap: 24px; }
   .statement__cols { grid-template-columns: 1fr; margin-left: 0; gap: 24px; }
 }
 
@@ -443,5 +498,5 @@ h3 {
   .nav__links { display: none; }
   .hero__sky img { object-position: 66% 55%; }
   .hero__title { flex-direction: column; align-items: flex-start; gap: 12px; }
-  .seasons__grid { grid-template-columns: 1fr; }
+  .layers__steps, .skills__list { grid-template-columns: 1fr; }
 }

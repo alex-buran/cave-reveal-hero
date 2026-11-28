@@ -6,8 +6,8 @@ A landing page concept for a Dolomites walking company, built around one
 cinematic intro. The page opens inside a dark cave looking out at the Tre
 Cime di Lavaredo. The camera then walks out through the opening, the
 landscape settles into place and the title rises in. Below the hero, the
-page continues with routes, huts, seasons and a journal, using image
-placeholders ready for real photography.
+page is a case study of the piece itself: the concept, the two photo
+layers, the motion timeline as a chart, and the skills behind it.
 
 ## What it does
 
@@ -23,8 +23,9 @@ placeholders ready for real photography.
   plus a slow drift on the final frame so it never looks frozen.
 - **Edge safe.** The landscape layer bleeds past the viewport, so no gap
   appears at any point of the zoom, on wide or tall screens.
-- **Placeholder sections.** Routes, huts, seasons and journal with labelled
-  image placeholders in their final aspect ratios, revealed on scroll.
+- **Case study below the fold.** The back layer and the cut out front layer
+  shown side by side, the four steps of the cut out, and a chart of the
+  intro timeline drawn from the same timings the animation uses.
 - **Details.** Film grain overlay, a replay control for the intro,
   responsive layout down to phone width, and reduced motion support.
 
@@ -32,7 +33,7 @@ placeholders ready for real photography.
 
 - `index.html` · page structure
 - `styles.css` · layout, type and motion styles
-- `main.js` · cave cut out, intro timeline and scroll reveals
+- `main.js` · cave cut out, intro timeline, timeline chart and scroll reveals
 - `assets/img/` · the two photographs
 
 ## Tech

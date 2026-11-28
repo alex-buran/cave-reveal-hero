@@ -80,9 +80,52 @@
 
   tl.progress(0);
 
+  // Show the cut out cave on its own in the Layers section.
+  function showCaveLayer() {
+    var src = document.querySelector('.hero__cave');
+    var fig = document.querySelector('.layer__cave');
+    fig.width = src.width;
+    fig.height = src.height;
+    fig.getContext('2d').drawImage(src, 0, 0);
+  }
+
   Promise.all([buildCave(), document.querySelector('.hero__sky img').decode(), document.fonts.ready])
-    .then(function () { reduceMotion ? tl.progress(1) : tl.play(); })
+    .then(function () {
+      showCaveLayer();
+      reduceMotion ? tl.progress(1) : tl.play();
+    })
     .catch(function () { tl.progress(1); });
+
+  // Motion chart: the same start times and durations as the timeline above, in seconds.
+  // The drift runs for 12s; the chart stops at 7s.
+  var CHART = [
+    ['Intro line', [[0.4, 1.2], [1.9, 0.8]]],
+    ['Landscape', [[0, 1.6, 'soft'], [2.2, 2.6]]],
+    ['Cave', [[2.2, 2.6]]],
+    ['Title letters', [[3.8, 1.66]]],
+    ['Interface', [[4.5, 1.2]]],
+    ['Drift', [[4.8, 2.2, 'soft']]]
+  ];
+
+  var rows = document.querySelector('.chart__rows');
+  CHART.forEach(function (row) {
+    var el = document.createElement('div');
+    el.className = 'chart__row';
+    var track = document.createElement('div');
+    track.className = 'chart__track';
+    row[1].forEach(function (b) {
+      var bar = document.createElement('span');
+      bar.className = 'chart__bar' + (b[2] ? ' chart__bar--soft' : '');
+      bar.style.setProperty('--start', b[0]);
+      bar.style.setProperty('--dur', b[1]);
+      track.appendChild(bar);
+    });
+    var label = document.createElement('span');
+    label.textContent = row[0];
+    el.appendChild(label);
+    el.appendChild(track);
+    rows.appendChild(el);
+  });
 
   document.querySelector('.hero__replay').addEventListener('click', function () {
     window.scrollTo(0, 0);
