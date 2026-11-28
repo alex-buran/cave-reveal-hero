@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Altitude · Walk the Dolomites</title>
+  <meta name="description" content="Guided hut-to-hut walking routes through the Dolomites. Landing page concept.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <section class="hero" aria-label="Introduction">
+    <div class="hero__sky">
+      <img src="assets/img/dolomites.jpg" alt="The Tre Cime di Lavaredo at twilight">
+    </div>
+    <canvas class="hero__cave" aria-hidden="true"></canvas>
+
+    <nav class="nav">
+      <a class="nav__logo" href="#">Altitude</a>
+      <ul class="nav__links">
+        <li><a href="#routes">Routes</a></li>
+        <li><a href="#huts">Huts</a></li>
+        <li><a href="#seasons">Seasons</a></li>
+        <li><a href="#journal">Journal</a></li>
+      </ul>
+      <a class="nav__cta" href="https://softburn.tech">Plan a trip</a>
+    </nav>
+
+    <p class="hero__intro"><span class="mask"><span>Step through the dark.</span></span></p>
+
+    <div class="hero__title">
+      <h1 aria-label="Dolomites">Dolomites</h1>
+      <p class="hero__side">Three limestone towers, two thousand metres up, lit blue in the last minutes of the day.<br><a href="#routes">Explore the routes</a></p>
+    </div>
+
+    <button class="hero__replay" type="button">Replay</button>
+  </section>
+
+  <main>
+    <section class="statement">
+      <p class="statement__lead reveal">We plan slow, hut-to-hut walks through the Dolomites, so all you have to do is put one foot in front of the other.</p>
+      <div class="statement__cols">
+        <p class="reveal">Every route is walked by our guides each season. We book the huts, move your luggage between valleys and keep a plan B for the weather.</p>
+        <p class="reveal">Small groups of up to eight, or a private guide for two. No summit races, just long days in good light and dinners above the clouds.</p>
+      </div>
+    </section>
+
+    <section class="routes" id="routes">
+      <header class="section-head">
+        <span class="section-head__num">01</span>
+        <h2>Routes</h2>
+      </header>
+      <div class="routes__grid">
+        <article class="route reveal">
+          <div class="ph ph--portrait"><span>Image · Route 01 · 4:5</span></div>
+          <h3>Tre Cime Loop</h3>
+          <dl class="route__meta"><div><dt>Days</dt><dd>3</dd></div><div><dt>Distance</dt><dd>28 km</dd></div><div><dt>Level</dt><dd>Moderate</dd></div></dl>
+        </article>
+        <article class="route reveal">
+          <div class="ph ph--portrait"><span>Image · Route 02 · 4:5</span></div>
+          <h3>Alta Via 1</h3>
+          <dl class="route__meta"><div><dt>Days</dt><dd>9</dd></div><div><dt>Distance</dt><dd>120 km</dd></div><div><dt>Level</dt><dd>Demanding</dd></div></dl>
+        </article>
+        <article class="route reveal">
+          <div class="ph ph--portrait"><span>Image · Route 03 · 4:5</span></div>
+          <h3>Seceda Ridge</h3>
+          <dl class="route__meta"><div><dt>Days</dt><dd>2</dd></div><div><dt>Distance</dt><dd>17 km</dd></div><div><dt>Level</dt><dd>Easy</dd></div></dl>
+        </article>
+      </div>
+    </section>
+
+    <section class="huts" id="huts">
+      <header class="section-head">
+        <span class="section-head__num">02</span>
+        <h2>Huts</h2>
+      </header>
+      <div class="huts__layout">
+        <div class="ph ph--wide reveal"><span>Image · Hut interior · 3:2</span></div>
+        <ol class="huts__list">
+          <li class="reveal"><span>Rifugio Locatelli</span><span>2,405 m</span></li>
+          <li class="reveal"><span>Rifugio Lagazuoi</span><span>2,752 m</span></li>
+          <li class="reveal"><span>Rifugio Nuvolau</span><span>2,575 m</span></li>
+          <li class="reveal"><span>Rifugio Firenze</span><span>2,037 m</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="seasons" id="seasons">
+      <header class="section-head">
+        <span class="section-head__num">03</span>
+        <h2>Seasons</h2>
+      </header>
+      <div class="seasons__grid">
+        <div class="season reveal"><h3>June</h3><p>Snow lingers on the high passes. Quiet trails, wildflowers below 2,000 m.</p></div>
+        <div class="season reveal"><h3>July · August</h3><p>All huts open, long evenings. Book early, storms build most afternoons.</p></div>
+        <div class="season reveal"><h3>September</h3><p>Clear air, cooler days and the best light of the year. Our favourite month.</p></div>
+        <div class="season reveal"><h3>Winter</h3><p>Huts close. Snowshoe days from the valley towns on request.</p></div>
+      </div>
+    </section>
+
+    <section class="journal" id="journal">
+      <header class="section-head">
+        <span class="section-head__num">04</span>
+        <h2>Journal</h2>
+      </header>
+      <div class="journal__grid">
+        <a class="post reveal" href="#">
+          <div class="ph ph--wide"><span>Image · Article · 3:2</span></div>
+          <span class="post__tag">Field notes</span>
+          <h3>What to pack for a week between huts</h3>
+        </a>
+        <a class="post reveal" href="#">
+          <div class="ph ph--wide"><span>Image · Article · 3:2</span></div>
+          <span class="post__tag">Routes</span>
+          <h3>Reading the afternoon sky above Cortina</h3>
+        </a>
+      </div>
+    </section>
+
+    <section class="cta">
+      <p class="cta__kicker reveal">Next season starts in June</p>
+      <a class="cta__link reveal" href="https://softburn.tech">Plan a trip</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="footer__logo">Altitude</span>
+    <p>Landing page concept. Photos: <a href="https://commons.wikimedia.org/wiki/File:Le_Tre_Cime_dopo_il_tramonto,_dal_Rifugio_Locatelli.jpg">Alessandro Drago</a> and <a href="https://commons.wikimedia.org/wiki/File:N-KA-D115_N-KA-D116_Badami_Fort_Temple_Lake_View_From_Cave.jpg">Jmadhu</a>, CC BY-SA 4.0.</p>
+    <p>Designed and built by <a href="https://softburn.tech">Softburn.tech</a></p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
